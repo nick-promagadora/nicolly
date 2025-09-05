@@ -1,10 +1,5 @@
-numero = 8
-
-if numero > 0:
-    print("positivo")
-elif numero < 0:
-    print("negativo")
-else:
-    print("zero")
+for num in range(1, 11):
+    if num%2 == 0:
+        print(num)
                  
                 
