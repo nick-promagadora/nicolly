@@ -1,5 +1,6 @@
-for num in range(1, 11):
-    if num%2 == 0:
-        print(num)
+from utilidades import texto, matematica
+
+print("Caracteres:", texto.conta_caracteres("bom dia"))
+print("Dobro:", matematica.dobro(15))
                  
                 
